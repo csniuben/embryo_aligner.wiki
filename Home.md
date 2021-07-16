@@ -1,5 +1,5 @@
 # Welcome to the embryo_aligner wiki!
-## **1.** Introduction
+## **1.** [Introduction](https://github.com/csniuben/embryo_aligner/wiki/Introduction)
 ## **2.** User guideline
 ## **3.** Demo example
 * ### _Alignment of EPIC database embryo samples_
