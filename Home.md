@@ -2,6 +2,6 @@
 ## Introduction
 ## User guideline
 ## Demo example
-### Alignment of EPIC database embryo samples
-### Alignment of Du lab embryo samples
-### Cross experiment alignment
+* ### _Alignment of EPIC database embryo samples_
+* ### _Alignment of Du lab embryo samples_
+* ### _Cross experiment alignment_
