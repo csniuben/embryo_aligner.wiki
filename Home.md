@@ -1,7 +1,7 @@
 # Welcome to the embryo_aligner wiki!
-**1.** ## Introduction
-**2.** ## User guideline
-**3.** ## Demo example
+## **1.** ## Introduction
+## **2.** ## User guideline
+## **3.** ## Demo example
 * ### _Alignment of EPIC database embryo samples_
 * ### _Alignment of Du lab embryo samples_
 * ### _Cross experiment alignment_
