@@ -5,4 +5,4 @@
 * ### _Alignment of EPIC database embryo samples_
 * ### _Alignment of Du lab embryo samples_
 * ### _Cross experiment alignment_
-
+## **4.** [Citation](https://github.com/csniuben/embryo_aligner/wiki/4.-Citation)
